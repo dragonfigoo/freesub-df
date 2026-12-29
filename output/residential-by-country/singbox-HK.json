@@ -5,21 +5,16 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.17.215.148",
-      "server_port": 443,
-      "uuid": "e6b39bae-ee37-4565-b8af-8bb35189013b",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
       "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "raising-brunette-pointing-orbit.trycloudflare.com",
-        "insecure": false
-      },
       "transport": {
         "type": "ws",
-        "path": "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
         "headers": {
-          "Host": "raising-brunette-pointing-orbit.trycloudflare.com"
+          "Host": "www.bing.com"
         }
       }
     },
@@ -28,14 +23,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
